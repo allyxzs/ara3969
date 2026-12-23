@@ -1,0 +1,10 @@
+name: ara3969
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Service Pricing Guide — interactive guide to pricing your services with worked examples, common traps and frequently asked questions (ARA 3969, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3969:
+    main: src/main.cr
